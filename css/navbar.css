@@ -68,6 +68,12 @@
     .logo-img {
         height: 36px;
     }
+
+    .logo-container {
+        min-height: 36px;
+        height: 36px;
+        justify-content: center;
+    }
 }
 
 /* Mobile sizing */
@@ -75,6 +81,11 @@
     .logo-img {
         height: 30px;
         max-width: 140px;
+    }
+
+    .logo-container {
+        min-height: 30px;
+        height: 30px;
     }
 }
 
