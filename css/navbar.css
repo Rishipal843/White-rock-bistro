@@ -1,0 +1,260 @@
+/* ========================================================================== 
+   White Rock Bistro - Floating Capsule Navbar Stylesheet
+   ========================================================================== */
+
+/* Keep navbar typography identical even when individual pages load other fonts. */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.navbar-wrapper {
+    position: fixed;
+    top: 20px;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 0 24px;
+    transition: all 0.3s ease;
+}
+
+.nav-container {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(27, 53, 40, 0.94); /* Deep Coastal Forest Green */
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    padding: 10px 24px;
+    border-radius: 50px;
+    box-shadow: 0 10px 30px rgba(18, 36, 27, 0.35);
+    border: 1px solid rgba(191, 160, 105, 0.3); /* Warm Brass Border */
+    transition: all 0.3s ease;
+}
+
+/* Brand Title & Subtitle */
+.nav-left {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.logo-container {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    min-height: 42px;
+}
+
+.logo-img {
+    height: 42px;
+    width: auto;
+    max-width: 180px;
+    object-fit: contain;
+    display: block;
+}
+
+.logo-container:hover .logo-img {
+    transform: scale(1.03);
+}
+
+/* Tablet sizing */
+@media (max-width: 1024px) {
+    .logo-img {
+        height: 36px;
+    }
+}
+
+/* Mobile sizing */
+@media (max-width: 480px) {
+    .logo-img {
+        height: 30px;
+        max-width: 140px;
+    }
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.nav-link {
+    color: #E6EAE7;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 300;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    border-radius: 30px;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+.nav-link.active, 
+.nav-link:hover {
+    background-color: rgba(191, 160, 105, 0.18);
+    color: var(--accent-gold, #BFA069);
+}
+
+.mobile-book-btn {
+    display: none;
+}
+
+/* Right Action: Reserve Button */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.btn-book {
+    background-color: var(--accent-gold, #BFA069);
+    color: #1B3528;
+    padding: 10px 22px;
+    border-radius: 4px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    flex-shrink: 0;
+}
+
+.btn-book:hover {
+    background-color: var(--accent-gold-hover, #AA8B54);
+    color: #FFFFFF;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+/* Hamburger Button */
+.hamburger {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: var(--accent-gold, #BFA069);
+    padding: 6px;
+    transition: transform 0.3s ease;
+}
+
+.hamburger:hover {
+    transform: scale(1.1);
+}
+
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+
+/* Tablet & Mobile Screens (<= 1024px) */
+@media (max-width: 1024px) {
+    .navbar-wrapper {
+        padding: 0 16px;
+        top: 15px;
+    }
+
+    .nav-right .btn-book {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+        z-index: 1001;
+    }
+
+    /* Mobile Dropdown Drawer */
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        right: 0;
+        width: 100%;
+        background: rgba(27, 53, 40, 0.98);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.45);
+        align-items: stretch;
+        gap: 8px;
+        border: 1px solid rgba(191, 160, 105, 0.3);
+        z-index: 999;
+    }
+
+    .nav-links.active {
+        display: flex !important;
+        animation: navSlideDown 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .nav-link {
+        width: 100%;
+        color: #FFFFFF;
+        padding: 12px 18px;
+        font-size: 15px;
+        border-radius: 8px;
+        text-align: center;
+    }
+
+    .mobile-book-btn {
+        display: block;
+        background-color: var(--accent-gold, #BFA069) !important;
+        color: #1B3528 !important;
+        text-align: center;
+        margin-top: 10px;
+        font-weight: 700;
+        border-radius: 30px;
+    }
+}
+
+/* Small Mobile Screens (<= 480px) */
+@media (max-width: 480px) {
+    .navbar-wrapper {
+        padding: 0 12px;
+        top: 12px;
+    }
+
+    .nav-container {
+        padding: 8px 16px;
+        border-radius: 40px;
+    }
+
+    .logo-title {
+        font-size: 15px;
+    }
+
+    .logo-subtitle {
+        font-size: 8.5px;
+    }
+
+    .nav-links {
+        top: 58px;
+        padding: 16px;
+    }
+}
+
+@keyframes navSlideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

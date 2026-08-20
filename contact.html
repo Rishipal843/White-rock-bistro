@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservations &amp; Contact | White Rock Bistro</title>
+  <meta name="description" content="Book your dining experience or get in touch with White Rock Bistro at 15791 Marine Drive, White Rock, BC.">
+
+  <!-- Google Fonts (Fraunces & Karla) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Karla:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- External Stylesheets -->
+  <link rel="stylesheet" href="./css/global.css">
+  <link rel="stylesheet" href="./css/navbar.css">
+  <link rel="stylesheet" href="./css/footer.css">
+  <link rel="stylesheet" href="./css/contact.css">
+</head>
+<body>
+
+  <!-- Top Navbar Placeholder -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- ==========================================================================
+       1. Hero Section
+       ========================================================================== -->
+  <section class="contact-hero-section">
+    <div class="contact-hero-overlay"></div>
+    <div class="contact-hero-container">
+      <span class="contact-hero-eyebrow">JOIN US</span>
+      <h1 class="contact-hero-title">Reservations &amp; Contact</h1>
+      <p class="contact-hero-lead">
+        Book your dining experience or get in touch with our team.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       2. Dark Reservation Section (Full Name, Mobile, Date, Time, Guests)
+       ========================================================================== -->
+ <section class="contact-booking-section" id="reserve">
+  <div class="contact-booking-container">
+    
+    <!-- Left Column: Copy & Checklist -->
+    <div class="booking-info-col">
+      <span class="booking-eyebrow">TABLE BOOKING</span>
+      <h2 class="booking-title">Reserve Your Spot</h2>
+      <p class="booking-desc">
+        Enjoy candlelight dining, ocean breezes, and prime coastal cuisine. For parties over 6 or special events, please call us directly.
+      </p>
+
+      <ul class="booking-benefits-list">
+        <li>
+          <i class="fa-solid fa-circle-check"></i>
+          <span>Instant Table Confirmation</span>
+        </li>
+        <li>
+          <i class="fa-solid fa-circle-check"></i>
+          <span>Candlelight &amp; Window Seating Options</span>
+        </li>
+        <li>
+          <i class="fa-solid fa-circle-check"></i>
+          <span>Free Customer Parking Available</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Right Column: Dark Reservation Form -->
+    <div class="booking-form-card">
+      <form class="booking-form" action="#" method="post">
+        
+        <!-- Full Name -->
+        <div class="form-group full-width">
+          <label for="fullName">FULL NAME</label>
+          <input type="text" id="fullName" name="fullName" placeholder="e.g. John Smith" required>
+        </div>
+
+        <!-- Mobile & Date -->
+        <div class="form-row-2col">
+          <div class="form-group">
+            <label for="mobile">MOBILE</label>
+            <input type="tel" id="mobile" name="mobile" placeholder="(604) 000-0000" required>
+          </div>
+          <div class="form-group">
+            <label for="resDate">DATE</label>
+            <input type="date" id="resDate" name="resDate" required>
+          </div>
+        </div>
+
+        <!-- Time & Guests -->
+        <div class="form-row-2col">
+          <div class="form-group">
+            <label for="resTime">TIME</label>
+            <div class="time-input-group">
+              <input type="text" id="resTime" name="resTime" placeholder="e.g. 6:30" required>
+              <div class="ampm-toggle">
+                <button type="button" class="ampm-btn">AM</button>
+                <button type="button" class="ampm-btn active">PM</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="guests">GUESTS</label>
+            <select id="guests" name="guests" required>
+              <option value="1">1 Person</option>
+              <option value="2" selected>2 People</option>
+              <option value="3">3 People</option>
+              <option value="4">4 People</option>
+              <option value="5">5 People</option>
+              <option value="6">6 People</option>
+              <option value="group">7+ (Private Event)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Optional Message Field -->
+        <div class="form-group full-width">
+          <label for="message">SPECIAL REQUESTS / MESSAGE</label>
+          <textarea id="message" name="message" rows="3" placeholder="Dietary preferences, special occasion, window seating request (optional)..."></textarea>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="booking-submit-btn">CONFIRM RESERVATION</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+  <!-- ==========================================================================
+       3. Location & Hours Section (Cream Canvas)
+       ========================================================================== -->
+  <section class="contact-details-section">
+    <div class="contact-details-container">
+      
+      <div class="contact-section-header">
+        <span class="location-eyebrow">VISIT US</span>
+        <h2 class="location-title">Location &amp; Hours</h2>
+      </div>
+
+      <div class="location-grid">
+        
+        <!-- Left: Info Cards -->
+        <div class="location-info-card">
+          
+          <!-- Address -->
+          <div class="info-item">
+            <div class="info-icon-badge">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div class="info-content">
+              <h3 class="info-heading">Address</h3>
+              <p class="info-text">15791 Marine Dr, White Rock, BC V4B 1E5, Canada</p>
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="info-item">
+            <div class="info-icon-badge">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div class="info-content">
+              <h3 class="info-heading">Phone</h3>
+              <a href="tel:6044861004" class="info-phone-link">+1 604-486-1004</a>
+            </div>
+          </div>
+
+          <!-- Opening Hours -->
+          <div class="info-item">
+            <div class="info-icon-badge">
+              <i class="fa-regular fa-clock"></i>
+            </div>
+            <div class="info-content">
+              <h3 class="info-heading">Opening Hours</h3>
+              <ul class="hours-schedule">
+                <li><span>Monday:</span> <strong class="closed-tag">Closed</strong></li>
+                <li><span>Tuesday:</span> <strong>11 a.m. &ndash; 9 p.m.</strong></li>
+                <li><span>Wednesday:</span> <strong>11 a.m. &ndash; 9 p.m.</strong></li>
+                <li><span>Thursday:</span> <strong>11 a.m. &ndash; 9 p.m.</strong></li>
+                <li><span>Friday:</span> <strong>11 a.m. &ndash; 9 p.m.</strong></li>
+                <li><span>Saturday:</span> <strong>10 a.m. &ndash; 9 p.m.</strong></li>
+                <li><span>Sunday:</span> <strong>10 a.m. &ndash; 9 p.m.</strong></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Parking -->
+          <div class="info-item">
+            <div class="info-icon-badge">
+              <i class="fa-solid fa-square-parking"></i>
+            </div>
+            <div class="info-content">
+              <h3 class="info-heading">Parking</h3>
+              <p class="info-text">Free customer parking on the side of the building &amp; street parking available.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: Map Card -->
+        <div class="location-map-card">
+          <iframe 
+            title="White Rock Bistro Map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2613.630095908846!2d-122.8055627!3d49.0223594!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5485c3917d23d8c1%3A0x633391b0f1dfbb27!2s15791%20Marine%20Dr%2C%20White%20Rock%2C%20BC!5e0!3m2!1sen!2sca!4v1700000000000!5m2!1sen!2sca"
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer Placeholder -->
+  <div id="footer-placeholder"></div>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>

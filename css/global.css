@@ -1,0 +1,124 @@
+:root {
+    /* Brand Theme Colors matched directly to the UI images */
+    --bg-color: #F8F5EE;         /* Warm Ivory / Cream page canvas */
+    --bg-alt: #EFE9DC;           /* Soft muted warm cream for alternating sections */
+    --dark-pill: #1D3A2A;        /* Signature Deep Coastal Forest Green (Primary Base) */
+    --dark-pill-hover: #12241B;  /* Deeper green for hover states */
+    
+    --accent-gold: #BFA069;      /* Warm Muted Brass / Gold from hero button & tags */
+    --accent-gold-hover: #AA8B54;/* Darker brass hover */
+    --accent-red: #BFA069;       /* Accent fallback */
+    --accent-orange: #BFA069;    /* Accent fallback */
+    
+    --text-dark: #242B27;        /* Soft Charcoal Text */
+    --text-muted: #677069;       /* Muted Charcoal / Olive-Gray */
+    --text-main: #FFFFFF;        /* Crisp White / Ivory text */
+    
+    --border-color: #E2DBD0;     /* Subtle cream border */
+    
+    --font-heading: 'Montserrat', sans-serif;
+    --font-body: 'Poppins', sans-serif;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================================================================
+   Floating CTA Card Section (Matches Reference Images)
+   ========================================================================== */
+/* ==========================================================================
+   White Rock Bistro - Global CTA Section (global.css)
+   ========================================================================== */
+
+.global-cta-section {
+    width: 100%;
+    background-color: var(--bg-alt, #F8F5EE);
+    padding: 100px 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-top: 1px solid var(--border-color, #E2DBD0);
+}
+
+.global-cta-container {
+    max-width: 650px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.global-cta-title {
+    font-family: var(--font-heading, 'Fraunces', serif);
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 1.18;
+    color: var(--text-dark, #242B27);
+    margin-bottom: 16px;
+}
+
+.global-cta-lead {
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.7;
+    color: var(--text-muted, #677069);
+    margin-bottom: 36px;
+}
+
+.global-cta-btn {
+    display: inline-block;
+    background-color: var(--dark-pill, #1D3A2A);
+    color: var(--text-main, #FFFFFF);
+    padding: 14px 34px;
+    border-radius: var(--radius, 2px);
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: 1px solid var(--dark-pill, #1D3A2A);
+}
+
+.global-cta-btn:hover {
+    background-color: var(--dark-pill-hover, #12241B);
+    border-color: var(--dark-pill-hover, #12241B);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(18, 36, 27, 0.2);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 768px) {
+    .global-cta-section {
+        padding: 70px 20px;
+    }
+
+    .global-cta-title {
+        font-size: 32px;
+    }
+
+    .global-cta-lead {
+        font-size: 14px;
+        margin-bottom: 28px;
+    }
+
+    .global-cta-btn {
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+    }
+}

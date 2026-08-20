@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wine &amp; Cocktails | White Rock Bistro</title>
+  <meta name="description" content="Explore our beverage program at White Rock Bistro. Curated wines, classic handcrafted cocktails, draft beers, and thoughtful zero-proof selections on Marine Drive.">
+
+  <!-- Google Fonts (Fraunces & Karla) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Karla:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- External CSS Architecture -->
+  <link rel="stylesheet" href="./css/global.css">
+  <link rel="stylesheet" href="./css/navbar.css">
+  <link rel="stylesheet" href="./css/footer.css">
+  <link rel="stylesheet" href="./css/drinks.css">
+</head>
+<body>
+
+  <!-- Navigation Bar Placeholder -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- ==========================================================================
+       1. Drinks Hero Section
+       ========================================================================== -->
+  <section class="drinks-hero-section">
+    <div class="drinks-hero-overlay"></div>
+    <div class="drinks-hero-container">
+      <span class="drinks-hero-eyebrow">WINE &amp; COCKTAILS</span>
+      <h1 class="drinks-hero-title">Good Food Deserves a Good Glass</h1>
+      <p class="drinks-hero-lead">
+        Carefully selected wines, classic cocktails, local draft beer and thoughtful zero-proof options.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       2. Drinks Category Filter Navigation Bar
+       ========================================================================== -->
+<!-- Category Filter Container (Without <nav>) -->
+<div class="drinks-category-bar" role="toolbar" aria-label="Drinks categories">
+  <div class="drinks-category-container">
+    <a href="#cocktails" class="drinks-pill active">COCKTAILS</a>
+    <a href="#sparkling" class="drinks-pill">SPARKLING</a>
+    <a href="#white-wine" class="drinks-pill">WHITE WINE</a>
+    <a href="#rose" class="drinks-pill">ROS&Eacute;</a>
+    <a href="#red-wine" class="drinks-pill">RED WINE</a>
+    <a href="#beer" class="drinks-pill">BEER</a>
+    <a href="#non-alcoholic" class="drinks-pill">NON-ALCOHOLIC</a>
+  </div>
+</div>
+
+
+
+<!-- ==========================================================================
+     1. Cocktails Section
+     ========================================================================== -->
+<section class="drinks-section" id="cocktails">
+  <div class="drinks-section-container">
+    
+    <!-- Left Column: Feature Image -->
+    <div class="drinks-feature-img-col">
+      <div class="drinks-feature-img-wrap">
+        <img 
+          src="./asset/images/dishes/drinks2.jpg" 
+          alt="Handcrafted cocktails served on a dark wood bar counter" 
+          class="drinks-feature-img"
+        >
+      </div>
+    </div>
+
+    <!-- Right Column: Heading & Drink Listings -->
+    <div class="drinks-items-col">
+      <div class="drinks-cat-header">
+        <div class="drinks-cat-title-row">
+          <h2 class="drinks-cat-title">Cocktails</h2>
+          <span class="drinks-cat-tag">CLASSIC &amp; SIGNATURE</span>
+        </div>
+        <div class="drinks-cat-divider"></div>
+        <p class="drinks-cat-intro">
+          Classics made properly, plus a few of our own.
+        </p>
+      </div>
+
+      <div class="drinks-items-grid">
+        <!-- Item 1 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">MARINE DRIVE MARTINI</h3>
+          <p class="drinks-item-desc">Gin or vodka, dry vermouth, citrus twist</p>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">SMOKED OLD FASHIONED</h3>
+          <p class="drinks-item-desc">Bourbon, demerara, aromatic bitters</p>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">PIER SPRITZ</h3>
+          <p class="drinks-item-desc">Aperitivo, sparkling wine, soda, orange</p>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">ESPRESSO MARTINI</h3>
+          <p class="drinks-item-desc">Vodka, coffee liqueur, fresh espresso</p>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">NEGRONI</h3>
+          <p class="drinks-item-desc">Gin, bitter aperitivo, sweet vermouth</p>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">MARGARITA</h3>
+          <p class="drinks-item-desc">Tequila, lime, orange liqueur</p>
+        </div>
+
+        <!-- Item 7 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">BISTRO CAESAR</h3>
+          <p class="drinks-item-desc">Vodka, clamato, spice, fresh garnish</p>
+        </div>
+
+        <!-- Item 8 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">MOJITO</h3>
+          <p class="drinks-item-desc">Rum, fresh mint, lime, soda</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==========================================================================
+     2. Sparkling Section (Reversed Layout)
+     ========================================================================== -->
+<section class="drinks-section drinks-section-reversed" id="sparkling">
+  <div class="drinks-section-container">
+    
+    <!-- Left Column: Heading & Drink Listings -->
+    <div class="drinks-items-col">
+      <div class="drinks-cat-header">
+        <div class="drinks-cat-title-row">
+          <h2 class="drinks-cat-title">Sparkling</h2>
+          <span class="drinks-cat-tag">6 OZ | 9 OZ | BOTTLE</span>
+        </div>
+        <div class="drinks-cat-divider"></div>
+        <p class="drinks-cat-intro">
+          For celebrations, or for a Tuesday.
+        </p>
+      </div>
+
+      <div class="drinks-items-grid">
+        <!-- Item 1 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">PROSECCO</h3>
+          <p class="drinks-item-desc">Italy &mdash; crisp, green apple, fine bubbles</p>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">BRUT ROS&Eacute;</h3>
+          <p class="drinks-item-desc">BC &mdash; strawberry, dry finish</p>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">CHAMPAGNE</h3>
+          <p class="drinks-item-desc">France &mdash; by the bottle</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Feature Image -->
+    <div class="drinks-feature-img-col">
+      <div class="drinks-feature-img-wrap">
+        <img 
+          src="./asset/images/dishes/sparkling1.jpg" 
+          alt="Sommelier pouring red wine into a glass at the warm brass bar" 
+          class="drinks-feature-img"
+        >
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- ==========================================================================
+     White Wine Section (Full-Width / 3-Column Grid)
+     ========================================================================== -->
+<section class="drinks-section-full" id="white-wine">
+  <div class="drinks-full-container">
+    
+    <div class="drinks-cat-header">
+      <div class="drinks-cat-title-row">
+        <h2 class="drinks-cat-title">White Wine</h2>
+        <span class="drinks-cat-tag">6 OZ | 9 OZ | BOTTLE</span>
+      </div>
+      <div class="drinks-cat-divider"></div>
+      <p class="drinks-cat-intro">
+        Coastal-friendly whites that sit well with seafood and pasta.
+      </p>
+    </div>
+
+    <div class="drinks-grid-3col">
+      <!-- Item 1 -->
+      <div class="drinks-item">
+        <h3 class="drinks-item-name">SAUVIGNON BLANC</h3>
+        <p class="drinks-item-desc">Citrus, passionfruit, bright acidity</p>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="drinks-item">
+        <h3 class="drinks-item-name">PINOT GRIS</h3>
+        <p class="drinks-item-desc">BC &mdash; pear, crisp and clean</p>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="drinks-item">
+        <h3 class="drinks-item-name">CHARDONNAY</h3>
+        <p class="drinks-item-desc">Okanagan &mdash; lightly oaked, orchard fruit</p>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="drinks-item">
+        <h3 class="drinks-item-name">RIESLING</h3>
+        <p class="drinks-item-desc">Off-dry, stone fruit, lively finish</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==========================================================================
+     Rosé Section (Full-Width / 3-Column Grid)
+     ========================================================================== -->
+<section class="drinks-section-full" id="rose">
+  <div class="drinks-full-container">
+    
+    <div class="drinks-cat-header">
+      <div class="drinks-cat-title-row">
+        <h2 class="drinks-cat-title">Ros&eacute;</h2>
+        <span class="drinks-cat-tag">6 OZ | 9 OZ | BOTTLE</span>
+      </div>
+      <div class="drinks-cat-divider"></div>
+      <p class="drinks-cat-intro">
+        Easy pours for warm afternoons by the water.
+      </p>
+    </div>
+
+    <div class="drinks-grid-3col">
+      <!-- Item 1 -->
+      <div class="drinks-item">
+        <h3 class="drinks-item-name">PROVEN&Ccedil;AL ROS&Eacute;</h3>
+        <p class="drinks-item-desc">France &mdash; dry, red berry, mineral</p>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="drinks-item">
+        <h3 class="drinks-item-name">BC ROS&Eacute;</h3>
+        <p class="drinks-item-desc">Local &mdash; fresh strawberry and citrus</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==========================================================================
+     Red Wine Section (Split Layout with Image)
+     ========================================================================== -->
+<section class="drinks-section" id="red-wine">
+  <div class="drinks-section-container">
+    
+    <!-- Left Column: Feature Image -->
+    <div class="drinks-feature-img-col">
+      <div class="drinks-feature-img-wrap">
+        <img 
+          src="./asset/images/dishes/red wine.jpg" 
+          alt="Bartender pouring red wine into a glass under warm ambient lighting" 
+          class="drinks-feature-img"
+        >
+      </div>
+    </div>
+
+    <!-- Right Column: Heading & Wine Listings -->
+    <div class="drinks-items-col">
+      <div class="drinks-cat-header">
+        <div class="drinks-cat-title-row">
+          <h2 class="drinks-cat-title">Red Wine</h2>
+          <span class="drinks-cat-tag">6 OZ | 9 OZ | BOTTLE</span>
+        </div>
+        <div class="drinks-cat-divider"></div>
+        <p class="drinks-cat-intro">
+          Built for the grill &mdash; from silky to structured.
+        </p>
+      </div>
+
+      <div class="drinks-items-grid">
+        <!-- Item 1 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">PINOT NOIR</h3>
+          <p class="drinks-item-desc">Cherry, earth, silky texture</p>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">MERLOT</h3>
+          <p class="drinks-item-desc">BC &mdash; plum, soft tannin</p>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">CABERNET SAUVIGNON</h3>
+          <p class="drinks-item-desc">Okanagan &mdash; cassis, cedar, firm structure</p>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">CHIANTI CLASSICO</h3>
+          <p class="drinks-item-desc">Italy &mdash; bright, savoury, food-friendly</p>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">MALBEC</h3>
+          <p class="drinks-item-desc">Argentina &mdash; dark fruit, smooth finish</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+<!-- ==========================================================================
+     Beer Section (Reversed Split Layout)
+     ========================================================================== -->
+<section class="drinks-section drinks-section-reversed" id="beer">
+  <div class="drinks-section-container">
+    
+    <!-- Left Column: Heading & Beer Listings -->
+    <div class="drinks-items-col">
+      <div class="drinks-cat-header">
+        <div class="drinks-cat-title-row">
+          <h2 class="drinks-cat-title">Beer</h2>
+          <span class="drinks-cat-tag">DRAFT, BOTTLES &amp; CANS</span>
+        </div>
+        <div class="drinks-cat-divider"></div>
+        <p class="drinks-cat-intro">
+          Rotating local taps alongside familiar bottles and cans.
+        </p>
+      </div>
+
+      <div class="drinks-items-grid">
+        <!-- Item 1 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">LOCAL DRAFT LAGER</h3>
+          <p class="drinks-item-desc">Rotating BC tap</p>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">WEST COAST IPA</h3>
+          <p class="drinks-item-desc">Draft &mdash; citrus and pine</p>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">PALE ALE</h3>
+          <p class="drinks-item-desc">Draft &mdash; balanced and easy drinking</p>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">BOTTLES &amp; CANS</h3>
+          <p class="drinks-item-desc">Domestic and imported selection &mdash; ask your server</p>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">NON-ALCOHOLIC BEER</h3>
+          <p class="drinks-item-desc">Crisp, alcohol-free option</p>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="drinks-item">
+          <h3 class="drinks-item-name">CIDER</h3>
+          <p class="drinks-item-desc">Dry apple cider</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Feature Image -->
+    <div class="drinks-feature-img-col">
+      <div class="drinks-feature-img-wrap">
+        <img 
+          src="./asset/images/dishes/beer.jpg" 
+          alt="Two freshly poured draft beers on a classic wooden bar top next to beer taps" 
+          class="drinks-feature-img"
+        >
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==========================================================================
+     Non-Alcoholic Section (Full-Width / 3-Column Grid)
+     ========================================================================== -->
+<section class="drinks-section-full" id="non-alcoholic">
+  <div class="drinks-full-container">
+    
+    <div class="drinks-cat-header">
+      <div class="drinks-cat-title-row">
+        <h2 class="drinks-cat-title">Non-Alcoholic</h2>
+        <span class="drinks-cat-tag">MOCKTAILS, COFFEE &amp; TEA</span>
+      </div>
+      <div class="drinks-cat-divider"></div>
+      <p class="drinks-cat-intro">
+        Everything you need for a night out without the alcohol.
+      </p>
+    </div>
+
+    <div class="drinks-grid-3col">
+      <!-- Item 1 -->
+      <div class="drinks-item">
+        <h3 class="drinks-item-name">ALCOHOL-FREE SPRITZ</h3>
+        <p class="drinks-item-desc">Zero-proof aperitivo, soda, orange</p>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="drinks-item">
+        <h3 class="drinks-item-name">HOUSE LEMONADE</h3>
+        <p class="drinks-item-desc">Fresh mint and citrus</p>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="drinks-item">
+        <h3 class="drinks-item-name">VIRGIN CAESAR</h3>
+        <p class="drinks-item-desc">Clamato, spice, fresh garnish</p>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="drinks-item">
+        <h3 class="drinks-item-name">SOFT DRINKS &amp; JUICES</h3>
+        <p class="drinks-item-desc">Cola, ginger ale, soda, orange, apple, cranberry</p>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="drinks-item">
+        <h3 class="drinks-item-name">COFFEE &amp; ESPRESSO</h3>
+        <p class="drinks-item-desc">Americano, latte, cappuccino</p>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="drinks-item">
+        <h3 class="drinks-item-name">TEA SELECTION</h3>
+        <p class="drinks-item-desc">Black, green and herbal teas</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==========================================================================
+     Bottom Call To Action Section (Pull Up a Seat at the Bar)
+     ========================================================================== -->
+<!-- ==========================================================================
+     Global Call To Action (CTA) Section
+     ========================================================================== -->
+<section class="global-cta-section">
+  <div class="global-cta-container">
+    <h2 class="global-cta-title">Pull Up a Seat at the Bar</h2>
+    <p class="global-cta-lead">
+      Our list rotates regularly &mdash; ask your server what's new by the glass tonight.
+    </p>
+    <a href="./contact.html#reserve" class="global-cta-btn">RESERVE A TABLE</a>
+  </div>
+</section>
+
+
+
+  <!-- Footer Placeholder -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Scripts -->
+  <script src="./js/script.js"></script>
+</body>
+</html>

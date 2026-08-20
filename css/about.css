@@ -1,0 +1,359 @@
+/* ========================================================================== 
+   White Rock Bistro - Complete About Page Stylesheet (about.css)
+   Structured to match home.css design tokens & typography rules
+   ========================================================================== */
+
+/* Load the same fonts used by the Home and Drinks page styles. */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================================================================
+   1. About Hero Section
+   ========================================================================== */
+.about-hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 380px;
+    display: flex;
+    align-items: flex-end;
+    background-image: url('../asset/images/interior/IMG_6413.JPEG');
+    background-position: center 30%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 80px 24px 60px;
+    overflow: hidden;
+}
+
+.about-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(18, 36, 27, 0.45) 0%,
+        rgba(15, 28, 22, 0.65) 60%,
+        rgba(10, 20, 15, 0.88) 100%
+    );
+    z-index: 1;
+}
+
+.about-hero-container {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.about-hero-eyebrow {
+    display: block;
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--accent-gold, #BFA069);
+    margin-bottom: 14px;
+    opacity: 0.95;
+}
+
+.about-hero-title {
+    font-family: var(--font-heading, 'Fraunces', serif);
+    font-size: 52px;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: 6px;
+    color: var(--text-main, #FFFFFF);
+    margin-bottom: 18px;
+    text-transform: uppercase;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.about-hero-lead {
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.7;
+    color: #DDE5E0;
+    max-width: 620px;
+    margin: 0;
+}
+
+/* ==========================================================================
+   2. Modular Section Layout & Content Columns
+   ========================================================================== */
+.about-section {
+    width: 100%;
+    padding: 100px 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.about-split-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 68px;
+    align-items: center;
+}
+
+.about-grid-reversed {
+    grid-template-columns: 1.15fr 1fr;
+}
+
+.about-text-col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.about-eyebrow {
+    display: block;
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3.5px;
+    text-transform: uppercase;
+    color: var(--accent-gold, #BFA069);
+    margin-bottom: 18px;
+}
+
+.about-heading {
+    font-family: var(--font-heading, 'Fraunces', serif);
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 1.18;
+    color: var(--text-dark, #242B27);
+    margin-bottom: 16px;
+}
+
+.about-divider {
+    width: 46px;
+    height: 1px;
+    background-color: var(--accent-gold, #BFA069);
+    margin-bottom: 24px;
+}
+
+.about-body {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.about-body p {
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 15.5px;
+    font-weight: 300;
+    line-height: 1.75;
+    color: var(--text-muted, #677069);
+}
+
+.about-quote {
+    margin-top: 24px;
+    padding-left: 20px;
+    border-left: 2px solid var(--accent-gold, #BFA069);
+    font-family: var(--font-heading, 'Fraunces', serif);
+    font-size: 17px;
+    font-style: italic;
+    color: var(--text-dark, #242B27);
+    line-height: 1.6;
+}
+
+/* Image Wrappers */
+.about-image-col {
+    position: relative;
+    width: 100%;
+}
+
+.about-img-wrap {
+    width: 100%;
+    height: 480px;
+    border-radius: var(--radius, 2px);
+    overflow: hidden;
+    background-color: #E3DCD1;
+    box-shadow: 0 16px 40px rgba(36, 43, 39, 0.12);
+}
+
+.about-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.about-img-wrap:hover .about-img {
+    transform: scale(1.03);
+}
+
+/* ==========================================================================
+   3. The Experience Section (4-Column Occasions Grid)
+   ========================================================================== */
+.about-section-header {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 56px;
+}
+
+.about-section-header .about-heading {
+    margin-bottom: 14px;
+}
+
+.about-sublead {
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.7;
+    color: var(--text-muted, #677069);
+}
+
+.about-occasions-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.about-occasion-card {
+    background-color: var(--bg-color, #F8F5EE);
+    padding: 36px 26px;
+    border: 1px solid var(--border-color, #E2DBD0);
+    border-radius: var(--radius, 2px);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: all 0.3s ease;
+}
+
+.about-occasion-card:hover {
+    border-color: var(--accent-gold, #BFA069);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(36, 43, 39, 0.06);
+}
+
+.about-card-icon {
+    font-size: 22px;
+    color: var(--accent-gold, #BFA069);
+    margin-bottom: 20px;
+}
+
+.about-card-title {
+    font-family: var(--font-heading, 'Fraunces', serif);
+    font-size: 21px;
+    font-weight: 400;
+    color: var(--text-dark, #242B27);
+    margin-bottom: 4px;
+}
+
+.about-card-desc {
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 12.5px;
+    font-weight: 300;
+    line-height: 1.7;
+    color: var(--text-muted, #677069);
+}
+
+/* ==========================================================================
+   4. Our Vision Section (4 Numbered Pillar Items)
+   ========================================================================== */
+.about-vision-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+}
+
+.about-vision-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 18px;
+    border-top: 1px solid var(--border-color, #E2DBD0);
+}
+
+.about-vision-num {
+    font-family: var(--font-heading, 'Fraunces', serif);
+    font-size: 14px;
+    color: var(--accent-gold, #BFA069);
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.about-vision-title {
+    font-family: var(--font-heading, 'Fraunces', serif);
+    font-size: 21px;
+    font-weight: 400;
+    color: var(--text-dark, #242B27);
+    margin-bottom: 4px;
+}
+
+.about-vision-desc {
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 12.5px;
+    font-weight: 300;
+    line-height: 1.7;
+    color: var(--text-muted, #677069);
+}
+
+/* ==========================================================================
+   5. Responsive Breakpoints
+   ========================================================================== */
+@media (max-width: 1024px) {
+    .about-occasions-grid,
+    .about-vision-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+}
+
+@media (max-width: 992px) {
+    .about-hero-title {
+        font-size: 52px;
+    }
+
+    .about-section {
+        padding: 70px 20px;
+    }
+
+    .about-split-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about-grid-reversed {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .about-img-wrap {
+        height: 360px;
+    }
+
+    .about-heading {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-hero-title {
+        font-size: 34px;
+        margin-bottom: 14px;
+    }
+
+    .about-heading {
+        font-size: 28px;
+    }
+
+    .about-occasions-grid,
+    .about-vision-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .about-img-wrap {
+        height: 260px;
+    }
+}

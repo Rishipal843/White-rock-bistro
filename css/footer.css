@@ -1,0 +1,218 @@
+/* ==========================================================================
+   White Rock Bistro - Footer Stylesheet (footer.css)
+   Palette: Deep Coastal Forest Green (#1B3528 / #12241B) & Warm Brass (#BFA069)
+   ========================================================================== */
+
+.footer {
+    background-color: var(--dark-pill, #12241B);
+    color: var(--text-main, #FFFFFF);
+    padding: 80px 8% 30px;
+    border-top: 1px solid rgba(191, 160, 105, 0.25);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.3fr 0.8fr 1.1fr 1.1fr;
+    gap: 40px;
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Image Logo Handling */
+.footer-logo {
+    display: inline-block;
+    margin-bottom: 18px;
+    min-height: 46px;
+}
+
+.footer-logo img {
+    height: 46px;
+    width: auto;
+    max-width: 180px;
+    object-fit: contain;
+    display: block;
+}
+
+.brand-description {
+    font-family: var(--font-body, 'Karla', sans-serif);
+    color: #CBD5CE;
+    font-size: 14.4px; /* 0.9rem */
+    font-weight: 300;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 12px;
+}
+
+.footer-socials a {
+    width: 38px;
+    height: 38px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(191, 160, 105, 0.3);
+    color: var(--accent-gold, #BFA069);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+    background: var(--accent-gold, #BFA069);
+    color: var(--forest-dark, #12241B);
+    transform: translateY(-3px);
+}
+
+/* Column Titles */
+.footer-title {
+    font-family: var(--font-heading, 'Fraunces', serif);
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    color: var(--text-main, #FFFFFF);
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 8px;
+}
+
+.footer-title::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 32px;
+    height: 2px;
+    background-color: var(--accent-gold, #BFA069);
+}
+
+/* Links List */
+.footer-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-nav a {
+    font-family: var(--font-body, 'Karla', sans-serif);
+    color: #D6E0DA;
+    font-size: 14.4px; /* 0.9rem */
+    font-weight: 300;
+    text-decoration: none;
+    transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.footer-nav a:hover {
+    color: var(--accent-gold, #BFA069);
+    padding-left: 5px;
+}
+
+/* Contact Details */
+.footer-contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer-contact-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 14px; /* 0.88rem */
+    font-weight: 300;
+    color: #D6E0DA;
+    line-height: 1.5;
+}
+
+.footer-contact-list i {
+    color: var(--accent-gold, #BFA069);
+    margin-top: 3px;
+    font-size: 15px;
+}
+
+.footer-contact-list a {
+    color: #D6E0DA;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-contact-list a:hover {
+    color: var(--accent-gold, #BFA069);
+}
+
+/* Hours List */
+.footer-hours-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.footer-hours-list li {
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 13.6px; /* 0.85rem */
+    font-weight: 300;
+    color: #D6E0DA;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 4px;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+}
+
+.closed-text {
+    color: var(--accent-gold, #BFA069);
+    font-weight: 600;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+    max-width: 1200px;
+    margin: 50px auto 0;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+}
+
+.copyright {
+    font-family: var(--font-body, 'Karla', sans-serif);
+    color: #8C9990;
+    font-size: 13.6px; /* 0.85rem */
+    font-weight: 300;
+}
+
+/* Responsive Queries */
+@media (max-width: 992px) {
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 576px) {
+    .footer {
+        padding: 60px 5% 25px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}

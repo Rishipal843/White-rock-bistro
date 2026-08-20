@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | White Rock Bistro</title>
+  <meta name="description" content="Explore the menu at White Rock Bistro. Coastal seafood, steaks from the grill, fresh pasta, and comforting bistro classics on Marine Drive, White Rock.">
+    
+  <!-- Google Fonts (Fraunces & Karla) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Karla:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- External CSS Architecture -->
+  <link rel="stylesheet" href="./css/global.css">
+  <link rel="stylesheet" href="./css/navbar.css">
+  <link rel="stylesheet" href="./css/footer.css">
+  <link rel="stylesheet" href="./css/menu.css">
+</head>
+<body>
+
+  <!-- 1. Navigation Bar Placeholder -->
+  <div id="navbar-placeholder"></div>
+
+<!-- ==========================================================================
+     1. Menu Page Hero Section
+     ========================================================================== -->
+<section class="menu-hero-section">
+  <div class="menu-hero-overlay"></div>
+  <div class="menu-hero-container">
+            <span class="hero-eyebrow">The Menu</span>
+    <h1 class="menu-hero-title">From Our Kitchen</h1>
+    <p class="menu-hero-lead">
+      Coastal seafood, steaks from the grill, fresh pasta and comforting bistro classics &mdash; designed for relaxed dining by the ocean.
+    </p>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     2. Category Pill Filter Navigation Bar
+     ========================================================================== -->
+<div class="menu-category-nav" aria-label="Menu categories">
+  <div class="menu-category-container">
+    <a href="#starters" class="menu-pill active">STARTERS &amp; SHAREABLES</a>
+    <a href="#soups-salads" class="menu-pill">SOUPS &amp; SALADS</a>
+    <a href="#pasta" class="menu-pill">PASTA</a>
+    <a href="#seafood" class="menu-pill">SEAFOOD</a>
+    <a href="#steaks-mains" class="menu-pill">STEAKS &amp; MAINS</a>
+    <a href="#bistro-favourites" class="menu-pill">BISTRO FAVOURITES</a>
+    <a href="#desserts" class="menu-pill">DESSERTS</a>
+  </div>
+</div>
+
+<!-- ==========================================================================
+     3. Starters & Shareables Section
+     ========================================================================== -->
+<section class="menu-section" id="starters">
+  <div class="menu-section-container">
+    
+    <!-- Left Column: Feature Image -->
+    <div class="menu-feature-img-col">
+      <div class="menu-feature-img-wrap">
+        <img 
+          src="./asset/images/dishes/starters.jpeg" 
+          alt="Fresh Pacific oysters, crispy calamari, and sourdough platter"
+          class="menu-feature-img"
+        >
+      </div>
+    </div>
+
+    <!-- Right Column: Heading & Dish Listings -->
+    <div class="menu-items-col">
+      
+      <div class="menu-cat-header">
+        <div class="menu-cat-title-row">
+          <h2 class="menu-cat-title">Starters &amp; Shareables</h2>
+          <span class="menu-cat-tag">FOR THE TABLE</span>
+        </div>
+        <div class="menu-cat-divider"></div>
+        <p class="menu-cat-intro">
+          Dishes made to pass around while the first bottle is opened.
+        </p>
+      </div>
+
+      <div class="menu-dishes-grid">
+        <div class="menu-dish-item">
+          <h3 class="dish-name">PACIFIC OYSTERS</h3>
+          <p class="dish-desc">Served on ice with mignonette and lemon</p>
+        </div>
+
+        <div class="menu-dish-item">
+          <h3 class="dish-name">SALT &amp; PEPPER CALAMARI</h3>
+          <p class="dish-desc">Crisp fried, chili, lime aioli</p>
+        </div>
+
+        <div class="menu-dish-item">
+          <h3 class="dish-name">STEAMED MUSSELS</h3>
+          <p class="dish-desc">White wine, garlic, herbs, grilled sourdough</p>
+        </div>
+
+        <div class="menu-dish-item">
+          <h3 class="dish-name">PRAWN COCKTAIL</h3>
+          <p class="dish-desc">Chilled prawns, classic cocktail sauce</p>
+        </div>
+
+        <div class="menu-dish-item">
+          <h3 class="dish-name">GARLIC BREAD WITH CHEESE</h3>
+          <p class="dish-desc">Warm, golden, made to share</p>
+        </div>
+
+        <div class="menu-dish-item">
+          <h3 class="dish-name">BRUSCHETTA</h3>
+          <p class="dish-desc">Tomato, basil, olive oil on toasted bread</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<!-- ==========================================================================
+     Soups & Salads Section (Reversed Layout)
+     ========================================================================== -->
+<section class="menu-section menu-section-reversed" id="soups-salads">
+  <div class="menu-section-container">
+    
+    <!-- Left Column: Content & Dish Listings -->
+    <div class="menu-items-col">
+      <div class="menu-cat-header">
+        <div class="menu-cat-title-row">
+          <h2 class="menu-cat-title">Soups &amp; Salads</h2>
+          <span class="menu-cat-tag">LIGHT &amp; FRESH</span>
+        </div>
+        <div class="menu-cat-divider"></div>
+        <p class="menu-cat-intro">
+          Something lighter to start, or a full plate on its own.
+        </p>
+      </div>
+
+      <div class="menu-dishes-grid">
+        <!-- Dish 1 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">SEAFOOD CHOWDER</h3>
+          <p class="dish-desc">Creamy chowder with fish, prawns and vegetables</p>
+        </div>
+
+        <!-- Dish 2 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">SOUP OF THE DAY</h3>
+          <p class="dish-desc">Ask your server for today's soup</p>
+        </div>
+
+        <!-- Dish 3 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">BISTRO CAESAR</h3>
+          <p class="dish-desc">Baby gem, parmesan, croutons, house dressing</p>
+        </div>
+
+        <!-- Dish 4 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">HOUSE GREEN SALAD</h3>
+          <p class="dish-desc">Mixed greens, cucumber, tomato, vinaigrette</p>
+        </div>
+
+        <!-- Dish 5 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">BEET &amp; GOAT CHEESE SALAD</h3>
+          <p class="dish-desc">Roasted beets, greens, toasted nuts</p>
+        </div>
+
+        <!-- Dish 6 / Modifier -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">ADD CHICKEN, PRAWNS OR SALMON</h3>
+          <p class="dish-desc">Turn any salad into a main</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Feature Image -->
+    <div class="menu-feature-img-col">
+      <div class="menu-feature-img-wrap">
+        <img 
+          src="./asset/images/dishes/salad and soups.jpg" 
+          alt="Fresh garden salad and creamy seafood chowder bowl"
+          class="menu-feature-img"
+        >
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<!-- ==========================================================================
+     Pasta Section
+     ========================================================================== -->
+<section class="menu-section" id="pasta">
+  <div class="menu-section-container">
+    
+    <!-- Left Column: Category Feature Image -->
+    <div class="menu-feature-img-col">
+      <div class="menu-feature-img-wrap">
+        <img 
+          src="./asset/images/dishes/dish-pasta.jpg" 
+          alt="Freshly prepared pasta twirled in a ceramic bowl with parmesan"
+          class="menu-feature-img"
+        >
+      </div>
+    </div>
+
+    <!-- Right Column: Category Header & Dish List -->
+    <div class="menu-items-col">
+      
+      <!-- Category Heading -->
+      <div class="menu-cat-header">
+        <div class="menu-cat-title-row">
+          <h2 class="menu-cat-title">Pasta</h2>
+          <span class="menu-cat-tag">A GROWING SELECTION</span>
+        </div>
+        <div class="menu-cat-divider"></div>
+        <p class="menu-cat-intro">
+          Our pasta selection continues to grow &mdash; ask about tonight's addition.
+        </p>
+      </div>
+
+      <!-- 2-Column Dish List Grid -->
+      <div class="menu-dishes-grid">
+        
+        <!-- Dish 1 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">RIGATONI BOLOGNESE</h3>
+          <p class="dish-desc">Slow-cooked beef ragù, parmesan</p>
+        </div>
+
+        <!-- Dish 2 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">WILD MUSHROOM TAGLIATELLE</h3>
+          <p class="dish-desc">Cream, herbs, parmesan</p>
+        </div>
+
+        <!-- Dish 3 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">PRAWN AGLIO E OLIO</h3>
+          <p class="dish-desc">Garlic, chili, olive oil, parsley</p>
+        </div>
+
+        <!-- Dish 4 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">SEAFOOD LINGUINE</h3>
+          <p class="dish-desc">Prawns, mussels, tomato and white wine broth</p>
+        </div>
+
+        <!-- Dish 5 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">FETTUCCINE ALFREDO</h3>
+          <p class="dish-desc">Classic cream sauce, parmesan</p>
+        </div>
+
+        <!-- Dish 6 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">PENNE ARRABBIATA</h3>
+          <p class="dish-desc">Spicy tomato, garlic, basil</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ==========================================================================
+     Seafood Section (Reversed Layout)
+     ========================================================================== -->
+<section class="menu-section menu-section-reversed" id="seafood">
+  <div class="menu-section-container">
+    
+    <!-- Left Column: Content & Dish Listings -->
+    <div class="menu-items-col">
+      <div class="menu-cat-header">
+        <div class="menu-cat-title-row">
+          <h2 class="menu-cat-title">Seafood</h2>
+          <span class="menu-cat-tag">FROM THE OCEAN</span>
+        </div>
+        <div class="menu-cat-divider"></div>
+        <p class="menu-cat-intro">
+          Fish and seafood entr&eacute;es, plus a daily feature from the kitchen.
+        </p>
+      </div>
+
+      <div class="menu-dishes-grid">
+        <!-- Dish 1 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">PAN-SEARED SALMON</h3>
+          <p class="dish-desc">Seasonal vegetables, herb butter</p>
+        </div>
+
+        <!-- Dish 2 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">GRILLED HALIBUT</h3>
+          <p class="dish-desc">Lemon caper sauce, potatoes, vegetables</p>
+        </div>
+
+        <!-- Dish 3 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">FISH OF THE DAY</h3>
+          <p class="dish-desc">Prepared to the kitchen&rsquo;s feature that evening</p>
+        </div>
+
+        <!-- Dish 4 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">GARLIC PRAWNS</h3>
+          <p class="dish-desc">Saut&eacute;ed prawns, garlic butter, rice or vegetables</p>
+        </div>
+
+        <!-- Dish 5 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">FISH &amp; CHIPS</h3>
+          <p class="dish-desc">Beer-battered cod, slaw, tartar sauce</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Category Feature Image -->
+    <div class="menu-feature-img-col">
+      <div class="menu-feature-img-wrap">
+        <img 
+          src="./asset/images/dishes/seafood.jpg" 
+          alt="Pan-seared salmon fillet served with grilled greens and broccolini"
+          class="menu-feature-img"
+        >
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+<!-- ==========================================================================
+     Steaks & Mains Section
+     ========================================================================== -->
+<section class="menu-section" id="steaks-mains">
+  <div class="menu-section-container">
+    
+    <!-- Left Column: Category Feature Image -->
+    <div class="menu-feature-img-col">
+      <div class="menu-feature-img-wrap">
+        <img 
+          src="./asset/images/dishes/steaks and mains.jpg" 
+          alt="Sliced prime striploin steak with peppercorn reduction sauce and rosemary"
+          class="menu-feature-img"
+        >
+      </div>
+    </div>
+
+    <!-- Right Column: Category Header & Dish List -->
+    <div class="menu-items-col">
+      
+      <!-- Category Header -->
+      <div class="menu-cat-header">
+        <div class="menu-cat-title-row">
+          <h2 class="menu-cat-title">Steaks &amp; Mains</h2>
+          <span class="menu-cat-tag">FROM THE GRILL</span>
+        </div>
+        <div class="menu-cat-divider"></div>
+        <p class="menu-cat-intro">
+          Substantial plates for bigger appetites and slower evenings.
+        </p>
+      </div>
+
+      <!-- 2-Column Dish List Grid -->
+      <div class="menu-dishes-grid">
+        
+        <!-- Dish 1 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">NEW YORK STRIPLOIN</h3>
+          <p class="dish-desc">Grilled to order, peppercorn jus, frites</p>
+        </div>
+
+        <!-- Dish 2 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">RIBEYE STEAK</h3>
+          <p class="dish-desc">Well marbled, herb butter, seasonal vegetables</p>
+        </div>
+
+        <!-- Dish 3 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">SLOW-ROASTED PRIME RIB</h3>
+          <p class="dish-desc">Yorkshire pudding, horseradish, jus</p>
+        </div>
+
+        <!-- Dish 4 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">BRAISED LAMB SHANK</h3>
+          <p class="dish-desc">Rosemary jus, creamy polenta</p>
+        </div>
+
+        <!-- Dish 5 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">ROAST CHICKEN SUPREME</h3>
+          <p class="dish-desc">Pan jus, seasonal vegetables</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<!-- ==========================================================================
+     Bistro Favourites Section (Reversed Layout)
+     ========================================================================== -->
+<section class="menu-section menu-section-reversed" id="bistro-favourites">
+  <div class="menu-section-container">
+    
+    <!-- Left Column: Content & Dish Listings -->
+    <div class="menu-items-col">
+      <div class="menu-cat-header">
+        <div class="menu-cat-title-row">
+          <h2 class="menu-cat-title">Bistro Favourites</h2>
+          <span class="menu-cat-tag">COMFORT CLASSICS</span>
+        </div>
+        <div class="menu-cat-divider"></div>
+        <p class="menu-cat-intro">
+          The familiar plates our regulars keep coming back for.
+        </p>
+      </div>
+
+      <div class="menu-dishes-grid">
+        <!-- Dish 1 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">BISTRO BURGER</h3>
+          <p class="dish-desc">Aged cheddar, bacon onion jam, frites</p>
+        </div>
+
+        <!-- Dish 2 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">CHICKEN SCHNITZEL</h3>
+          <p class="dish-desc">Crisp cutlet, lemon, seasonal sides</p>
+        </div>
+
+        <!-- Dish 3 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">STEAK SANDWICH</h3>
+          <p class="dish-desc">Grilled steak, garlic toast, frites</p>
+        </div>
+
+        <!-- Dish 4 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">VEGGIE PASTA BOWL</h3>
+          <p class="dish-desc">Seasonal vegetables, choice of sauce</p>
+        </div>
+
+        <!-- Dish 5 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">SOUP &amp; SANDWICH</h3>
+          <p class="dish-desc">Lunch favourite, served with the day's soup</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Category Feature Image -->
+    <div class="menu-feature-img-col">
+      <div class="menu-feature-img-wrap">
+        <img 
+          src="./asset/images/dishes/bistro special.png" 
+          alt="Warm dining room at sunset overlooking the White Rock waterfront"
+          class="menu-feature-img"
+        >
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+<!-- ==========================================================================
+     Desserts Section
+     ========================================================================== -->
+<section class="menu-section" id="desserts">
+  <div class="menu-section-container">
+    
+    <!-- Left Column: Category Feature Image -->
+    <div class="menu-feature-img-col">
+      <div class="menu-feature-img-wrap">
+        <img 
+          src="./asset/images/dishes/Dessert.jpg" 
+          alt="Crème brûlée, dark chocolate torte, and fresh berries served on a plate"
+          class="menu-feature-img"
+        >
+      </div>
+    </div>
+
+    <!-- Right Column: Category Header & Dish List -->
+    <div class="menu-items-col">
+      
+      <!-- Category Header -->
+      <div class="menu-cat-header">
+        <div class="menu-cat-title-row">
+          <h2 class="menu-cat-title">Desserts</h2>
+          <span class="menu-cat-tag">SAVE ROOM</span>
+        </div>
+        <div class="menu-cat-divider"></div>
+        <p class="menu-cat-intro">
+          A sweet finish, best shared with coffee or a glass of something.
+        </p>
+      </div>
+
+      <!-- 2-Column Dish List Grid -->
+      <div class="menu-dishes-grid">
+        
+        <!-- Dish 1 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">VANILLA CRÈME BRÛLÉE</h3>
+          <p class="dish-desc">Torched sugar, seasonal berries</p>
+        </div>
+
+        <!-- Dish 2 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">DARK CHOCOLATE TORTE</h3>
+          <p class="dish-desc">Sea salt, whipped cream</p>
+        </div>
+
+        <!-- Dish 3 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">LEMON TART</h3>
+          <p class="dish-desc">Toasted meringue</p>
+        </div>
+
+        <!-- Dish 4 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">NEW YORK CHEESECAKE</h3>
+          <p class="dish-desc">Berry compote</p>
+        </div>
+
+        <!-- Dish 5 -->
+        <div class="menu-dish-item">
+          <h3 class="dish-name">ICE CREAM &amp; SORBET</h3>
+          <p class="dish-desc">Ask for today's selection</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- ==========================================================================
+     Global Call To Action (CTA) Section
+     ========================================================================== -->
+<section class="global-cta-section">
+  <div class="global-cta-container">
+    <h2 class="global-cta-title">Join Us for Dinner</h2>
+    <p class="global-cta-lead">
+      Menu items change with the seasons and market availability. Call ahead for today's features and to reserve your table.
+    </p>
+    <a href="./contact.html#reserve" class="global-cta-btn">RESERVE A TABLE</a>
+  </div>
+</section>
+
+
+
+  <!-- 12. Footer Placeholder -->
+  <div id="footer-placeholder"></div>
+
+  <!-- External Script -->
+  <script src="./js/script.js"></script>
+</body>
+</html>

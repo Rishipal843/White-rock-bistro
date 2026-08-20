@@ -1,0 +1,518 @@
+/* ========================================================================== 
+   White Rock Bistro - Drinks Stylesheet (drinks.css)
+   Structured to match home.css & menu.css design tokens & typography rules
+   ========================================================================== */
+
+/* Use the same font files and content typography as the Menu page. */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================================================================
+   1. Drinks Hero Section
+   ========================================================================== */
+
+.drinks-hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 380px;
+    display: flex;
+    align-items: flex-end;
+    background-image: url('../asset/images/dishes/drinks1.jpg');
+    background-position: center 30%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 80px 24px 60px;
+    overflow: hidden;
+}
+
+/* Atmospheric Multi-Layer Dark Vignette Overlay */
+.drinks-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(18, 36, 27, 0.45) 0%,
+        rgba(15, 28, 22, 0.65) 60%,
+        rgba(10, 20, 15, 0.88) 100%
+    );
+    z-index: 1;
+}
+
+.drinks-hero-container {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: left;
+}
+
+/* Hero Eyebrow */
+.drinks-hero-eyebrow {
+    display: block;
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--accent-gold, #BFA069);
+    margin-bottom: 14px;
+    opacity: 0.95;
+}
+
+/* Hero Main Title */
+.drinks-hero-title {
+    font-family: var(--font-heading, 'Fraunces', serif);
+    font-size: 52px;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: 6px;
+    color: var(--text-main, #FFFFFF);
+    margin-bottom: 18px;
+    text-transform: uppercase;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Hero Lead Copy */
+.drinks-hero-lead {
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.7;
+    color: #DDE5E0;
+    max-width: 620px;
+    margin: 0;
+}
+
+/* ==========================================================================
+   2. Drinks Category Filter Bar (Div Toolbar)
+   ========================================================================== */
+
+.drinks-category-bar {
+    width: 100%;
+    background-color: var(--bg-color, #F8F5EE);
+    padding: 36px 24px 24px;
+    margin-top: 70px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.drinks-category-bar::-webkit-scrollbar {
+    display: none;
+}
+
+.drinks-category-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 12px;
+}
+
+/* Rounded Pill Category Link */
+.drinks-pill {
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 50px;
+    background-color: transparent;
+    border: 1px solid var(--border-color, #D2C9BB);
+    color: var(--text-muted, #677069);
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.25s ease;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.drinks-pill:hover {
+    border-color: var(--accent-gold, #BFA069);
+    color: var(--dark-pill, #1D3A2A);
+    background-color: rgba(191, 160, 105, 0.08);
+}
+
+/* ==========================================================================
+   3. Modular Drinks Sections Layout
+   ========================================================================== */
+
+.drinks-section {
+    width: 100%;
+    background-color: var(--bg-color, #F8F5EE);
+    padding: 80px 24px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.drinks-section-container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.35fr;
+    gap: 68px;
+    align-items: flex-start;
+}
+
+/* Left Image Column */
+.drinks-feature-img-col {
+    position: relative;
+    width: 100%;
+}
+
+.drinks-feature-img-wrap {
+    width: 100%;
+    height: 420px;
+    border-radius: var(--radius, 2px);
+    overflow: hidden;
+    background-color: #E3DCD1;
+    box-shadow: 0 16px 40px rgba(36, 43, 39, 0.12);
+}
+
+.drinks-feature-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.drinks-feature-img-wrap:hover .drinks-feature-img {
+    transform: scale(1.03);
+}
+
+/* Right Content & Drinks Column */
+.drinks-items-col {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.drinks-cat-header {
+    width: 100%;
+    margin-bottom: 38px;
+}
+
+.drinks-cat-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 20px;
+}
+
+/* Category Title matching home.css headings */
+.drinks-cat-title {
+    font-family: var(--font-heading, 'Fraunces', serif);
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 1.18;
+    color: var(--text-dark, #242B27);
+    margin: 0;
+}
+
+/* Category Tag / Modifier */
+.drinks-cat-tag {
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3.5px;
+    text-transform: uppercase;
+    color: var(--accent-gold, #BFA069);
+    white-space: nowrap;
+}
+
+.drinks-cat-divider {
+    width: 46px;
+    height: 1px;
+    background-color: var(--accent-gold, #BFA069);
+    margin: 16px 0;
+}
+
+/* Category Intro Description */
+.drinks-cat-intro {
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.7;
+    color: var(--text-muted, #677069);
+    margin: 0;
+}
+
+/* 2-Column Drink Items Grid */
+.drinks-items-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 40px;
+    row-gap: 32px;
+    width: 100%;
+}
+
+.drinks-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.drinks-item-name {
+    font-family: var(--font-heading, 'Fraunces', serif);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: 0;
+    color: var(--text-dark, #242B27);
+    margin: 0;
+}
+
+.drinks-item-desc {
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 1.7;
+    color: var(--text-muted, #677069);
+    margin: 0;
+}
+
+/* ==========================================================================
+   4. Reversed Section Layout (Text Left, Image Right)
+   ========================================================================== */
+
+.drinks-section-reversed .drinks-section-container {
+    grid-template-columns: 1.35fr 1fr;
+}
+
+/* ==========================================================================
+   5. Responsive Breakpoints (Matching home.css)
+   ========================================================================== */
+
+@media (max-width: 992px) {
+    .drinks-hero-title {
+        font-size: 52px;
+    }
+
+    .drinks-category-bar {
+        padding: 20px 16px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .drinks-category-container {
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+    }
+
+    .drinks-section {
+        padding: 60px 20px 80px;
+    }
+
+    .drinks-section-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .drinks-section-reversed .drinks-section-container {
+        grid-template-columns: 1fr;
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .drinks-feature-img-wrap {
+        height: 380px;
+    }
+
+    .drinks-cat-title {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 600px) {
+    .drinks-hero-title {
+        font-size: 34px;
+        margin-bottom: 14px;
+    }
+
+    .drinks-cat-title-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    .drinks-cat-title {
+        font-size: 28px;
+    }
+
+    .drinks-items-grid {
+        grid-template-columns: 1fr;
+        row-gap: 22px;
+    }
+
+    .drinks-feature-img-wrap {
+        height: 260px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --------------------------------------------------------------------------
+   Full-Width Wine Sections (White Wine, Rosé)
+   -------------------------------------------------------------------------- */
+.drinks-section-full {
+    width: 100%;
+    background-color: var(--bg-color, #F8F5EE);
+    padding: 60px 24px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 70px;
+}
+
+.drinks-full-container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* 3-Column Drink Items Grid */
+.drinks-grid-3col {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 40px;
+    row-gap: 32px;
+    width: 100%;
+}
+
+/* Responsive adjustments for 3-column layouts */
+@media (max-width: 992px) {
+    .drinks-section-full {
+        padding: 50px 20px 30px;
+    }
+
+    .drinks-grid-3col {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 30px;
+        row-gap: 28px;
+    }
+}
+
+@media (max-width: 600px) {
+    .drinks-grid-3col {
+        grid-template-columns: 1fr;
+        row-gap: 22px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   Drinks Page - CTA Section
+   ========================================================================== */
+
+.drinks-cta-section {
+    width: 100%;
+    background-color: var(--bg-alt, #F8F5EE);
+    padding: 100px 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-top: 1px solid var(--border-color, #E2DBD0);
+}
+
+.drinks-cta-container {
+    max-width: 650px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.drinks-cta-title {
+    font-family: var(--font-heading, 'Fraunces', serif);
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 1.18;
+    color: var(--text-dark, #242B27);
+    margin-bottom: 16px;
+}
+
+.drinks-cta-lead {
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.7;
+    color: var(--text-muted, #677069);
+    margin-bottom: 36px;
+}
+
+.drinks-cta-btn {
+    display: inline-block;
+    background-color: var(--dark-pill, #1D3A2A);
+    color: var(--text-main, #FFFFFF);
+    padding: 14px 34px;
+    border-radius: var(--radius, 2px);
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: 1px solid var(--dark-pill, #1D3A2A);
+}
+
+.drinks-cta-btn:hover {
+    background-color: var(--dark-pill-hover, #12241B);
+    border-color: var(--dark-pill-hover, #12241B);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(18, 36, 27, 0.2);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .drinks-cta-section {
+        padding: 70px 20px;
+    }
+
+    .drinks-cta-title {
+        font-size: 32px;
+    }
+
+    .drinks-cta-lead {
+        font-size: 14px;
+        margin-bottom: 28px;
+    }
+
+    .drinks-cta-btn {
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+    }
+}
