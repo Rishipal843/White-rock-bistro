@@ -94,13 +94,11 @@ document.addEventListener("DOMContentLoaded", () => {
         bookingForm.addEventListener("submit", (e) => {
             e.preventDefault();
 
-            // Extract values matching contact.html input IDs
             const fullName = document.getElementById("fullName")?.value.trim() || "";
             const mobile = document.getElementById("mobile")?.value.trim() || "";
             const resDate = document.getElementById("resDate")?.value || "";
             const resTime = document.getElementById("resTime")?.value.trim() || "";
             
-            // Get active AM/PM selection
             const activeAmPm = bookingForm.querySelector(".ampm-btn.active")?.textContent.trim() || "PM";
             const fullTime = `${resTime} ${activeAmPm}`;
 
@@ -108,7 +106,6 @@ document.addEventListener("DOMContentLoaded", () => {
             const guests = guestsSelect ? guestsSelect.options[guestsSelect.selectedIndex].text : "";
             const message = document.getElementById("message")?.value.trim() || "";
 
-            // Format message body for WhatsApp
             let text = `*New Table Reservation Request*\n\n` +
                        `*Name:* ${fullName}\n` +
                        `*Mobile:* ${mobile}\n` +
@@ -120,18 +117,70 @@ document.addEventListener("DOMContentLoaded", () => {
                 text += `\n*Special Requests:* ${message}`;
             }
 
-            // Target restaurant WhatsApp number (Country code + number, without '+' or symbols)
             const whatsappNumber = "8437953411";
             const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
 
-            // Open WhatsApp in a new tab
             window.open(whatsappURL, "_blank");
 
-            // Reset form and reset AM/PM selection back to PM
             bookingForm.reset();
             ampmBtns.forEach((b) => b.classList.remove("active"));
             const pmBtn = Array.from(ampmBtns).find((b) => b.textContent.trim() === "PM");
             if (pmBtn) pmBtn.classList.add("active");
         });
     }
+
+    // --------------------------------------------------------------------------
+    // 3. Private Event Inquiry Form -> WhatsApp Dispatcher (No Alert)
+    // --------------------------------------------------------------------------
+    const privateEventForm = document.querySelector(".private-inquiry-form");
+
+    if (privateEventForm) {
+        privateEventForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+
+            const privateName = document.getElementById("privateName")?.value.trim() || "";
+            const privateEmail = document.getElementById("privateEmail")?.value.trim() || "";
+            const privatePhone = document.getElementById("privatePhone")?.value.trim() || "";
+            const privateDate = document.getElementById("privateDate")?.value || "";
+            
+            const guestsSelect = document.getElementById("privateGuests");
+            const privateGuests = guestsSelect ? guestsSelect.options[guestsSelect.selectedIndex].text : "";
+            const privateDetails = document.getElementById("privateDetails")?.value.trim() || "";
+
+            let text = `*New Private Event Inquiry*\n\n` +
+                       `*Name:* ${privateName}\n` +
+                       `*Email:* ${privateEmail}\n` +
+                       `*Phone:* ${privatePhone}\n` +
+                       `*Preferred Date:* ${privateDate}\n` +
+                       `*Estimated Guests:* ${privateGuests}`;
+
+            if (privateDetails) {
+                text += `\n*Event Details:* ${privateDetails}`;
+            }
+
+            const whatsappNumber = "8437953411";
+            const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
+
+            window.open(whatsappURL, "_blank");
+
+            privateEventForm.reset();
+        });
+    }
+});
+
+// --------------------------------------------------------------------------
+// 4. Live Music JSON Schedule Loader
+// --------------------------------------------------------------------------
+document.addEventListener("DOMContentLoaded", function() {
+  fetch('./events.json')
+    .then(response => response.json())
+    .then(data => {
+      const musicData = data.liveMusic;
+      document.getElementById('music-title').textContent = musicData.title;
+      document.getElementById('music-desc').textContent = `${musicData.schedule} — ${musicData.description} (${musicData.featuredPerformer})`;
+    })
+    .catch(error => {
+      console.error('Error loading events:', error);
+      document.getElementById('music-desc').textContent = "Every Friday & Saturday (6:30 p.m. – 9:00 p.m.) featuring local acoustic artists in the dining room.";
+    });
 });

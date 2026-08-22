@@ -14,7 +14,7 @@
     min-height: 380px;
     display: flex;
     align-items: flex-end;
-    background-image: url('../asset/images/interior/IMG_6410.JPEG');
+    background-image: url('../asset/images/interior/IMG_6410.webp');
     background-position: center 30%;
     background-size: cover;
     background-repeat: no-repeat;
@@ -288,6 +288,128 @@
 
 .events-img-wrap:hover .events-img {
     transform: scale(1.03);
+}
+
+
+
+
+/* ==========================================================================
+   Private Event Inquiry Form Styles
+   ========================================================================== */
+
+.private-inquiry-section {
+    background-color: var(--bg-alt, #F4EFE6); /* Section alternating background color */
+}
+
+.private-inquiry-wrapper {
+    max-width: 760px;
+    width: 100%;
+    margin: 0 auto;
+    background-color: #FAF8F5; /* Distinct soft warm background color for the form container box */
+    padding: 50px 48px;
+    border-radius: var(--radius, 4px);
+    box-shadow: 0 12px 36px rgba(36, 43, 39, 0.06);
+    border: 1px solid rgba(191, 160, 105, 0.25);
+}
+
+.private-inquiry-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+}
+
+.form-row-2col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    color: var(--text-dark, #242B27);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    background-color: #FFFFFF; /* Distinct crisp white background for input fields */
+    border: 1px solid #D8D2C5;   /* Slightly richer border to contrast with white fields */
+    border-radius: var(--radius, 2px);
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 14px;
+    color: var(--text-dark, #242B27);
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--accent-gold, #BFA069);
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(191, 160, 105, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.private-form-submit-btn {
+    display: inline-block;
+    width: 100%;
+    background-color: var(--dark-pill, #1D3A2A);
+    color: var(--text-main, #FFFFFF);
+    padding: 16px;
+    border-radius: var(--radius, 2px);
+    font-family: var(--font-body, 'Karla', sans-serif);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 1px solid var(--dark-pill, #1D3A2A);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.private-form-submit-btn:hover {
+    background-color: var(--dark-pill-hover, #12241B);
+    border-color: var(--dark-pill-hover, #12241B);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(18, 36, 27, 0.2);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .private-inquiry-wrapper {
+        padding: 30px 20px;
+    }
+
+    .form-row-2col {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
 }
 
 /* --------------------------------------------------------------------------
